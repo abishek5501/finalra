@@ -1,0 +1,167 @@
+{
+  "names": {
+    "sender": "Shekkk",
+    "receiver": "Oviya"
+  },
+  "theme": {
+    "primaryColor": "#ff7ab2",
+    "secondaryColor": "#ff4d8d",
+    "accentColor": "#ffc0cb",
+    "fontFamily": "Arial, sans-serif"
+  },
+  "content": {
+    "title": "Will you be my Valentine?",
+    "subtitle": "Choose wisely. (The \"No\" button is... shy.)",
+    "yesButtonText": "YES ❤️",
+    "noButtonText": "NO 💔",
+  "successMessage": "💖 AADHUUUU!!! 💖",
+    "successSubtitle": "Olunga yes kudutha ilati polanthu irupa😂❤️😘",
+    "giftsTitle": "💝 Your Valentine Parisu 💝",
+    "giftsSubtitle": "Click here for the Valentine gifts,en moonji",
+    "songsTitle": "Namma Kadhal Playlist ra!🎵",
+    "photosTitle": "Kolaaru Moments! 📸",
+    "letterTitle": "To Enoda uyir and ulagam❤️",
+    "prosConsTitle": "Why You Should Choose me as Your Valentine ❤️",
+    "prosConsSubtitle": "Apudla onu ila !!!!"
+  },
+  "media": {
+    "mainBearGif": "/src/assets/cute-bear.gif",
+    "musicBearGif": "/src/assets/music-bear.gif",
+    "comfortBearGif": "/src/assets/comfort-bear.gif",
+    "kissBearGif": "/src/assets/kiss-bears.gif",
+    "photoBearGif": "/src/assets/photo-bear.gif",
+    "loveYouBearGif": "/src/assets/love-you-bear.gif",
+    "childGif": "/src/assets/child.gif",
+    "roseBearGif": "/src/assets/rose-bear.gif",
+    "cookBearGif": "/src/assets/cook-bear.gif",
+    "kissSingleBearGif": "/src/assets/kiss-bear.gif",
+    "leftButton": "/src/assets/left-button.png",
+    "rightButton": "/src/assets/right-button.png",
+    "envelopeSeal": "❤️"
+  },
+  "gifts": {
+    "gift1": "/src/assets/gift/gift1.jpg",
+    "gift2": "/src/assets/gift/gift2.jpg", 
+    "gift3": "/src/assets/gift/gift3.jpg"
+  },
+  "couplePhotos": [
+    {
+      "image": "/src/assets/couple_photo/pic1.jpg",
+      "caption": "Thodakkapulli ❤️❤️❤️"
+    },
+    {
+      "image": "/src/assets/couple_photo/pic2.jpg", 
+      "caption": "Mudhal selfie 😘"
+    },
+    {
+      "image": "/src/assets/couple_photo/pic3.jpg",
+      "caption": "Mudhal 💋"
+    },
+    {
+      "image": "/src/assets/couple_photo/pic4.jpg",
+      "caption": "Nabagam iruka? 😂❤️"
+    },
+    {
+      "image": "/src/assets/couple_photo/pic5.jpg",
+      "caption": "Kolaaaru 😂"
+    },
+    {
+      "image": "/src/assets/couple_photo/pic6.jpg",
+      "caption": "Osi Restroom 😂❤️"
+    }
+  ],
+  "prosCons": [
+    {
+      "gif": "/src/assets/cook-bear.gif",
+      "text": "Unaku daily kari vaangi samachu podra d 😂🍳"
+    },
+    {
+      "gif": "/src/assets/comfort-bear.gif", 
+      "text": "Free lyf tym Massage and kollam 😚"
+    },
+    {
+      "gif": "/src/assets/cute-bear.gif",
+      "text": "Nee evlo pesunalum keppa 😂 illa ketu tha aganum!"
+    },
+    {
+      "gif": "/src/assets/kiss-bears.gif",
+      "text": "Unlimited pachak pachak's mwahhhhh 💋😘)"
+    },
+    {
+      "gif": "/src/assets/photo-bear.gif",
+      "text": "Valachu valachu photo eduthu tharuva 📸"
+    },
+    {
+      "gif": "/src/assets/music-bear.gif",
+      "text": "Enoda inimaiyaana kural la paadra🎶😉"
+    }
+  ],
+  "songs": [
+    {
+      "id": 1,
+      "title": "Anbil Avan",
+      "duration": "4:12",
+      "album": "VTV",
+      "artist": "",
+      "cover": "/src/assets/album-covers/vtvv.jpg",
+      "audio": "/src/assets/songs/Anbil-Avan.mp3"
+    },
+    {
+      "id": 2,
+      "title": "Nenjukkul Peidhidum",
+      "duration": "6:11", 
+      "album": "Vaaranam Aayiram",
+      "artist": "",
+      "cover": "/src/assets/album-covers/va.jpg",
+      "audio": "/src/assets/songs/Nenjukkul-Peidhidum.mp3"
+    },
+    {
+      "id": 3,
+      "title": "Remo",
+      "duration": "04:05",
+      "album": "Sirikkadhey",
+      "artist": "",
+      "cover": "/src/assets/album-covers/remo.jpg",
+      "audio": "/src/assets/songs/Sirikkadhey.mp3"
+    },
+    {
+      "id": 4,
+      "title": "Naan Un",
+      "duration": "4:48",
+      "album": "24",
+      "artist": "",
+      "cover": "/src/assets/album-covers/24.jpg",
+      "audio": "/src/assets/songs/Naan-Un.mp3"
+    },
+    {
+      "id": 5,
+      "title": "Nenjukulla Nee",
+      "duration": "4:48",
+      "album": "Vadacurry",
+      "artist": "",
+      "cover": "/src/assets/album-covers/vadacurry.jpg",
+      "audio": "/src/assets/songs/Nenjukkul-Nee.mp3"
+    }
+  ],
+  "letter": {
+    "title": "Vanakkam d Pondatti,",
+    "content": [
+      "I loveeeeeeeeeeee youuuuuuuu d oviya ❤️ nee en lyf la varuveentu na konjo kooda expect panala, Una choose panathu than d enoda lyf la na pana periya nalla decision. Una maari oruthi kidaika na kuduthu vechu irukanum d.",
+      "Loving you will never stops. Kadaisi vara una na love panuva d, yaarukagavuh unaya avlo seekram la vitu kuduthuda mata, enaku nee venu d ❤️ en lyf ah unoda na imagine pani vechuta , nee ilaadha lyf la enaala yoschu kooda paaka mudiyathu. Olunga kalyanam panikla mapi 😘💋💋💋 Happy Valentine's Day d Pondatti❤️😘"
+    ],
+    "signature": "Forever yours,\nRam"
+  },
+  "navigation": {
+    "backToLove": "Back to Love",
+    "backToGifts": "Back to Gifts",
+    "backToPhotos": "Back to Photos",
+    "backToSongs": "Back to Songs",
+    "backToLetter": "Back to Letter"
+  },
+  "tooltips": {
+    "previous": "Previous",
+    "next": "Next",
+    "play": "Play",
+    "pause": "Pause"
+  }
+}
